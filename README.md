@@ -10,6 +10,16 @@ just sometimes. Thinking of it, I came up with an idea, to create an entire
 project to hold all those pieces of code, such as github actions sintax,
 database connections and so on.
 
+## Local Development
+
+Copy the example environment files and update any placeholder values as needed before starting the services with Docker Compose:
+
+```bash
+cp .env.example .env
+cp backend/.env.example backend/.env
+docker-compose up --build
+```
+
 ## Deploy applications with Github Actions
 
 ### Backend

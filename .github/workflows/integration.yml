@@ -7,6 +7,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v1
+      - name: Create local env files from examples
+        run: |
+          cp .env.example .env
+          cp backend/.env.example backend/.env
       - name: Build Backend Images
         run: docker-compose build backend
       - name: Run Backend and Database Containers
@@ -17,6 +21,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v1
+      - name: Create local env files from examples
+        run: |
+          cp .env.example .env
+          cp backend/.env.example backend/.env
       - name: Build Frontend Images
         run: docker-compose build frontend
       - name: Run Frontend Test using Jest
