@@ -1,4 +1,4 @@
-FROM python:3.8-alpine3.12
+FROM python:3.8-alpine3.20
 
 RUN python3 -m pip install --upgrade pip
 
@@ -9,7 +9,7 @@ RUN apk add --no-cache --virtual \
         libffi-dev \
         gcc
 
-RUN pip install poetry
+RUN pip install poetry==1.1.15 "virtualenv<20.26"
 RUN poetry config virtualenvs.create false
 
 WORKDIR /backend

@@ -17,7 +17,7 @@ Copy the example environment files and update any placeholder values as needed b
 ```bash
 cp .env.example .env
 cp backend/.env.example backend/.env
-docker-compose up --build
+docker compose up --build
 ```
 
 ## Deploy applications with Github Actions
